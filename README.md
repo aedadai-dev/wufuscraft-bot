@@ -45,3 +45,9 @@
 ---
 
 ## 📁 Структура проекта
+wufuscraft-bot/
+├── bot.py # Основной скрипт Telegram бота
+├── main.py # Скрипт Discord бота
+├── bot.db # SQLite база данных (создаётся автоматически)
+├── requirements.txt # Зависимости
+└── README.md # Документация
